@@ -1,0 +1,1 @@
+Пиктограммы технологий взяты из [Simple Icons 16.42.0](https://github.com/simple-icons/simple-icons/tree/16.42.0) ([лицензия](https://github.com/simple-icons/simple-icons/blob/16.42.0/LICENSE.md)). Названия и логотипы принадлежат их владельцам. Цвета адаптированы к тёмному фону.

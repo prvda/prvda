@@ -1,27 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">PRVDA — Fullstack, Product, Web</title>
-  <desc id="desc">Баннер профиля Влада: разработка понятных веб-продуктов от интерфейса до production.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="308" viewBox="0 0 1200 308" role="img" aria-labelledby="title">
+  <title id="title">prvda · Fullstack and Product Engineer</title>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#3a3a3a"/>
-      <stop offset="0.52" stop-color="#1c1c1c"/>
-      <stop offset="1" stop-color="#111111"/>
+    <linearGradient id="wave" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#57ebd2" stop-opacity="0"/><stop offset=".23" stop-color="#5becd6"/><stop offset=".59" stop-color="#6bafff"/><stop offset="1" stop-color="#9f88ff"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#858585" stroke-opacity="0.08" stroke-width="1"/>
-    </pattern>
-    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="32"/>
-    </filter>
+    <radialGradient id="bg" cx="73%" cy="74%" r="67%"><stop stop-color="#122d46"/><stop offset="1" stop-color="#0b1018"/></radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.1" fill="#b7e5ff" opacity=".16"/></pattern>
+    <clipPath id="frame"><rect width="1200" height="308" rx="21"/></clipPath>
   </defs>
-
-  <rect width="1200" height="320" rx="28" fill="url(#background)"/>
-  <rect width="1200" height="320" rx="28" fill="url(#grid)"/>
-  <circle cx="1055" cy="54" r="126" fill="#6b6b6b" fill-opacity="0.16" filter="url(#glow)"/>
-  <circle cx="1120" cy="260" r="96" fill="#858585" fill-opacity="0.09" filter="url(#glow)"/>
-
-  <g transform="translate(76 62)">
-    <text x="0" y="94" fill="#f2f2f2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="82" font-weight="760" letter-spacing="5">PRVDA</text>
-    <text x="2" y="137" fill="#bdbdbd" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="2.2">FULLSTACK  •  PRODUCT  •  WEB</text>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="308" fill="url(#bg)"/>
+    <rect x="510" width="690" height="308" fill="url(#dots)"/>
+    <g fill="none" stroke="url(#wave)" stroke-width="1.7">
+    <path d="M541.0 280.0 C632 297 718 -83 900 110 S1113 295 1270 40" opacity="0.90"/>
+    <path d="M544.9 281.7 C634 294.66 717.77 -73.55 899.64 112.66 S1113.73 286.51 1270 42.55" opacity="0.89"/>
+    <path d="M548.8 283.5 C636 292.33 717.55 -64.11 899.28 115.33 S1114.46 278.02 1270 45.11" opacity="0.88"/>
+    <path d="M552.7 285.2 C638 290 717.33 -54.66 898.93 118 S1115.2 269.53 1270 47.66" opacity="0.87"/>
+    <path d="M556.6 286.9 C640 287.66 717.11 -45.22 898.57 120.66 S1115.93 261.04 1270 50.22" opacity="0.86"/>
+    <path d="M560.4 288.7 C642 285.33 716.88 -35.77 898.22 123.33 S1116.66 252.55 1270 52.77" opacity="0.85"/>
+    <path d="M564.3 290.4 C644 283 716.66 -26.33 897.86 126 S1117.4 244.06 1270 55.33" opacity="0.84"/>
+    <path d="M568.2 292.1 C646 280.66 716.44 -16.88 897.51 128.66 S1118.13 235.57 1270 57.88" opacity="0.83"/>
+    <path d="M572.1 293.9 C648 278.33 716.22 -7.44 897.15 131.33 S1118.86 227.08 1270 60.44" opacity="0.82"/>
+    <path d="M576.0 295.6 C650 276 716 2 896.8 134 S1119.6 218.6 1270 63" opacity="0.81"/>
+    <path d="M579.9 297.3 C652 273.66 715.77 11.44 896.44 136.66 S1120.33 210.11 1270 65.55" opacity="0.80"/>
+    <path d="M583.8 299.1 C654 271.33 715.55 20.88 896.08 139.33 S1121.06 201.62 1270 68.11" opacity="0.79"/>
+    <path d="M587.7 300.8 C656 269 715.33 30.33 895.73 142 S1121.8 193.13 1270 70.66" opacity="0.77"/>
+    <path d="M591.6 302.5 C658 266.66 715.11 39.77 895.37 144.66 S1122.53 184.64 1270 73.22" opacity="0.76"/>
+    <path d="M595.4 304.3 C660 264.33 714.88 49.22 895.02 147.33 S1123.26 176.15 1270 75.77" opacity="0.75"/>
+    <path d="M599.3 306.0 C662 262 714.66 58.66 894.66 150 S1124 167.66 1270 78.33" opacity="0.74"/>
+    <path d="M603.2 307.7 C664 259.66 714.44 68.11 894.31 152.66 S1124.73 159.17 1270 80.88" opacity="0.73"/>
+    <path d="M607.1 309.5 C666 257.33 714.22 77.55 893.95 155.33 S1125.46 150.68 1270 83.44" opacity="0.72"/>
+    <path d="M611.0 311.2 C668 255 714 87 893.6 158 S1126.2 142.2 1270 86" opacity="0.71"/>
+    <path d="M614.9 312.9 C670 252.66 713.77 96.44 893.24 160.66 S1126.93 133.71 1270 88.55" opacity="0.70"/>
+    <path d="M618.8 314.7 C672 250.33 713.55 105.88 892.88 163.33 S1127.66 125.22 1270 91.11" opacity="0.69"/>
+    <path d="M622.7 316.4 C674 248 713.33 115.33 892.53 166 S1128.4 116.73 1270 93.66" opacity="0.68"/>
+    <path d="M626.6 318.1 C676 245.66 713.11 124.77 892.17 168.66 S1129.13 108.24 1270 96.22" opacity="0.67"/>
+    <path d="M630.4 319.9 C678 243.33 712.88 134.22 891.82 171.33 S1129.86 99.75 1270 98.77" opacity="0.66"/>
+    <path d="M634.3 321.6 C680 241 712.66 143.66 891.46 174 S1130.6 91.26 1270 101.33" opacity="0.65"/>
+    <path d="M638.2 323.3 C682 238.66 712.44 153.11 891.11 176.66 S1131.33 82.77 1270 103.88" opacity="0.64"/>
+    <path d="M642.1 325.1 C684 236.33 712.22 162.55 890.75 179.33 S1132.06 74.28 1270 106.44" opacity="0.63"/>
+    <path d="M646.0 326.8 C686 234 712 172 890.4 182 S1132.8 65.80 1270 109" opacity="0.62"/>
+    <path d="M649.9 328.5 C688 231.66 711.77 181.44 890.04 184.66 S1133.53 57.31 1270 111.55" opacity="0.61"/>
+    <path d="M653.8 330.3 C690 229.33 711.55 190.88 889.68 187.33 S1134.26 48.82 1270 114.11" opacity="0.60"/>
+    <path d="M657.7 332.0 C692 227 711.33 200.33 889.33 190 S1135 40.33 1270 116.66" opacity="0.59"/>
+    <path d="M661.6 333.7 C694 224.66 711.11 209.77 888.97 192.66 S1135.73 31.84 1270 119.22" opacity="0.58"/>
+    <path d="M665.4 335.5 C696 222.33 710.88 219.22 888.62 195.33 S1136.46 23.35 1270 121.77" opacity="0.57"/>
+    <path d="M669.3 337.2 C698 220 710.66 228.66 888.26 198 S1137.2 14.86 1270 124.33" opacity="0.56"/>
+    <path d="M673.2 338.9 C700 217.66 710.44 238.11 887.91 200.66 S1137.93 6.37 1270 126.88" opacity="0.54"/>
+    <path d="M677.1 340.7 C702 215.33 710.22 247.55 887.55 203.33 S1138.66 -2.11 1270 129.44" opacity="0.53"/>
+    <path d="M681.0 342.4 C704 213 710 257 887.2 206 S1139.4 -10.60 1270 132" opacity="0.52"/>
+    <path d="M684.9 344.1 C706 210.66 709.77 266.44 886.84 208.66 S1140.13 -19.08 1270 134.55" opacity="0.51"/>
+    <path d="M688.8 345.9 C708 208.33 709.55 275.88 886.48 211.33 S1140.86 -27.57 1270 137.11" opacity="0.50"/>
+    <path d="M692.7 347.6 C710 206 709.33 285.33 886.13 214 S1141.6 -36.06 1270 139.66" opacity="0.49"/>
+    <path d="M696.6 349.3 C712 203.66 709.11 294.77 885.77 216.66 S1142.33 -44.55 1270 142.22" opacity="0.48"/>
+    <path d="M700.4 351.1 C714 201.33 708.88 304.22 885.42 219.33 S1143.06 -53.04 1270 144.77" opacity="0.47"/>
+    <path d="M704.3 352.8 C716 199 708.66 313.66 885.06 222 S1143.8 -61.53 1270 147.33" opacity="0.46"/>
+    <path d="M708.2 354.5 C718 196.66 708.44 323.11 884.71 224.66 S1144.53 -70.02 1270 149.88" opacity="0.45"/>
+    <path d="M712.1 356.3 C720 194.33 708.22 332.55 884.35 227.33 S1145.26 -78.51 1270 152.44" opacity="0.44"/>
+    <path d="M716.0 358.0 C722 192 708 342 884 230 S1146 -87 1270 155" opacity="0.43"/>
+    </g>
+    <g stroke="#befff1" stroke-width="2" fill="none" opacity=".7">
+      <path d="M624 54h12m-6-6v12M1128 246h12m-6-6v12M984 54h12m-6-6v12"/>
+    </g>
+    <text x="67" y="166" fill="#f7fafc" font-family="Arial, Helvetica, sans-serif" font-size="140" font-weight="bold" letter-spacing="-8">prvda<tspan fill="#5befd1">.</tspan></text>
+    <text x="75" y="243" font-family="Consolas, monospace" font-size="22" letter-spacing="2" fill="#b5cbdc">FULLSTACK <tspan fill="#5befd1">/</tspan> PRODUCT ENGINEER</text>
   </g>
 </svg>
