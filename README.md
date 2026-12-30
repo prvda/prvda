@@ -1,10 +1,7 @@
 ![Летучая мышь](assets/profile-banner.webp)
 
 #Привет, я Влад
-
-[Написать в Telegram ↗](https://t.me/prvda)
-
-#Стек
+[Написать в Telegram](https://t.me/prvda)
 
 ![TypeScript](assets/stack/typescript.svg) ![React](assets/stack/react.svg) ![Next.js](assets/stack/nextdotjs.svg) ![Tailwind CSS](assets/stack/tailwindcss.svg)
 
