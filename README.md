@@ -1,10 +1,10 @@
-![Летучая мышь на ветке и замок над долиной в лунном свете](assets/profile-banner.webp)
+![Летучая мышь](assets/profile-banner.webp)
 
-## Привет, я Влад
+#Привет, я Влад
 
 [Написать в Telegram ↗](https://t.me/prvda)
 
-## Стек
+#Стек
 
 ![TypeScript](assets/stack/typescript.svg) ![React](assets/stack/react.svg) ![Next.js](assets/stack/nextdotjs.svg) ![Tailwind CSS](assets/stack/tailwindcss.svg)
 
